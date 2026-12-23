@@ -1,5 +1,9 @@
 //! Mergeon: cliente Git de escritorio (versión nativa en GPUI).
 
+// En release el binario es de Windows GUI (sin consola; el registro dual ya
+// escribe a archivo). En debug se conserva la consola para ver los logs.
+#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+
 mod commands;
 mod file_index;
 mod logging;
