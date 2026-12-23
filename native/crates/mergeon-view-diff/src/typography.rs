@@ -7,7 +7,7 @@ use mergeon_ui::ActivePaletteExt as _;
 
 use crate::highlight::{SyntaxColors, Token, TokenKind};
 
-/// Familia monoespaciada de los visores: Hurmit Nerd Font Mono, embebida en mergeon-ui
+/// Familia monoespaciada de los visores: JetBrains Mono Nerd Font, embebida en mergeon-ui
 /// (la `mono_font.family` del tema «Señal»).
 pub fn code_font_family(cx: &App) -> SharedString {
     cx.theme().mono_font_family.clone()

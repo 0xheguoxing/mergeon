@@ -28,13 +28,16 @@ licensed under the Apache License 2.0 to remain compatible with upstream Zed.
 
 ---
 
-## Hurmit Nerd Font Mono Typeface
+## JetBrains Mono Nerd Font Typeface
 
 Bundled in `native/crates/mergeon-ui/assets/fonts/`.
 
-- Hermit: Copyright (c) 2013, Pablo Caro — <http://pcaro.es/>, with Reserved
-  Font Name Hermit (hence the Nerd Fonts rename to «Hurmit»)
+- JetBrains Mono: Copyright 2020 The JetBrains Mono Project Authors
+  <https://github.com/JetBrains/JetBrainsMono>
 - Patched glyphs from the Nerd Fonts v3.5.1 archive: <https://github.com/ryanoasis/nerd-fonts/>
+- Modified by Mergeon: name records (ID 1/4/16/21) unified to the family name
+  «JetBrains Mono Nerd Font» so the embedded family resolves consistently on
+  DirectWrite (the Nerd Fonts archive keeps legacy names like «JetBrainsMono NF»).
 - License: **SIL Open Font License 1.1 (OFL-1.1)**
 - Full license text: [`crates/mergeon-ui/assets/fonts/LICENSE-nerd-fonts.txt`](crates/mergeon-ui/assets/fonts/LICENSE-nerd-fonts.txt)
 

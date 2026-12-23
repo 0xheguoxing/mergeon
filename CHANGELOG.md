@@ -11,7 +11,7 @@ Los cambios notables de Mergeon se documentan en este archivo. El formato sigue
 
 ### Cambiado
 
-- **Nueva tipografía de la app (Hurmit Nerd Font Mono + 思源黑体):** la interfaz y el código usan ahora **Hurmit Nerd Font Mono** en lugar de Geist/Geist Mono (hashes, ramas, cifras y diff incluidos; los comentarios del diff usan su cursiva), y los glifos que no cubre —el chino, sobre todo— se componen con **Source Han Sans SC (思源黑体)** mediante la pila de respaldo declarada en la raíz de cada ventana. Ambas familias van embebidas en el binario (sin depender de las fuentes del sistema) con sus licencias OFL en `mergeon-ui/assets/fonts/`. Hurmit solo trae pesos regular, negrita y ligera (más sus cursivas): los textos medium/semibold se resuelven con el peso más cercano. El generador del tema (`tools/gen-theme.py`) y las notas de terceros quedan alineados.
+- **Nueva tipografía de la app (JetBrains Mono Nerd Font + 思源黑体):** la interfaz y el código usan ahora **JetBrains Mono Nerd Font** en lugar de Geist/Geist Mono (hashes, ramas, cifras y diff incluidos; los comentarios del diff usan su cursiva), con la serie completa de pesos (regular, medium, semibold, negrita), y los glifos que no cubre —el chino, sobre todo— se componen con **Source Han Sans SC (思源黑体)** mediante la pila de respaldo declarada en la raíz de cada ventana. Ambas familias van embebidas en el binario (sin depender de las fuentes del sistema) con sus licencias OFL en `mergeon-ui/assets/fonts/`. El generador del tema (`tools/gen-theme.py`) y las notas de terceros quedan alineados.
 
 ## [0.20.1] — 2026-12-18
 

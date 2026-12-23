@@ -150,7 +150,7 @@ deduplicación es de `AppModel::load_repository_summary`, no de la vista).
   hace scroll el cuerpo entero en vez de encoger solo la lista
   (`AppDialog` no tiene `bodyClass`).
 - **README.** Ya no es el renderizador mínimo del original (ver «README»). La cursiva sí se ve:
-  Hurmit Nerd Font Mono se embebe con itálica. El código en línea va en Hurmit Nerd Font Mono al
+  JetBrains Mono Nerd Font se embebe con itálica. El código en línea va en JetBrains Mono Nerd Font al
   tamaño del texto (un texto con estilos no cambia de tamaño por tramos) y sin el relleno de la
   pastilla. Las imágenes no se descargan (la app no instala cliente HTTP en GPUI): un logo se ve
   como `[alt]` atenuado y un badge como una pastilla con su texto alternativo.

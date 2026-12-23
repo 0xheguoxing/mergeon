@@ -67,7 +67,7 @@ cargo test -p <crate>
 - GPUI no tiene `backdrop-filter`: donde el original desenfoca el fondo se usa el
   color opaco equivalente.
 
-- Tema: `mergeon_ui::init(cx)` registra las fuentes (Hurmit Nerd Font Mono y
+- Tema: `mergeon_ui::init(cx)` registra las fuentes (JetBrains Mono Nerd Font y
   Source Han Sans SC 思源黑体 como respaldo CJK) y el
   tema «Señal» claro/oscuro que genera `native/tools/gen-theme.py` (fuente de
   verdad: los tokens de Señal, no `globals.css`; la app nativa ya no sigue la

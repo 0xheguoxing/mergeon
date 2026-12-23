@@ -43,16 +43,18 @@ impl AssetSource for Assets {
     }
 }
 
-/// Hurmit Nerd Font Mono (Hermit de Pablo Caro con los glifos de Nerd Fonts,
-/// SIL OFL 1.1, ver `assets/fonts/LICENSE-nerd-fonts.txt`) para toda la
-/// interfaz y el código (con su cursiva para los comentarios del diff), y
-/// Source Han Sans SC (思源黑体, Adobe, SIL OFL 1.1, ver
+/// JetBrains Mono Nerd Font (JetBrains Mono con los glifos de Nerd Fonts, SIL
+/// OFL 1.1, ver `assets/fonts/LICENSE-nerd-fonts.txt`) para toda la interfaz y
+/// el código (con su cursiva para los comentarios del diff), y Source Han Sans
+/// SC (思源黑体, Adobe, SIL OFL 1.1, ver
 /// `assets/fonts/LICENSE-source-han-sans.txt`) como respaldo CJK declarado en
 /// la raíz de cada ventana (`src/root.rs`).
-const FONTS: [&[u8]; 6] = [
-    include_bytes!("../assets/fonts/HurmitNerdFontMono-Regular.otf"),
-    include_bytes!("../assets/fonts/HurmitNerdFontMono-Bold.otf"),
-    include_bytes!("../assets/fonts/HurmitNerdFontMono-Italic.otf"),
+const FONTS: [&[u8]; 8] = [
+    include_bytes!("../assets/fonts/JetBrainsMonoNerdFont-Regular.ttf"),
+    include_bytes!("../assets/fonts/JetBrainsMonoNerdFont-Medium.ttf"),
+    include_bytes!("../assets/fonts/JetBrainsMonoNerdFont-SemiBold.ttf"),
+    include_bytes!("../assets/fonts/JetBrainsMonoNerdFont-Bold.ttf"),
+    include_bytes!("../assets/fonts/JetBrainsMonoNerdFont-Italic.ttf"),
     include_bytes!("../assets/fonts/SourceHanSansSC-Regular.otf"),
     include_bytes!("../assets/fonts/SourceHanSansSC-Medium.otf"),
     include_bytes!("../assets/fonts/SourceHanSansSC-Bold.otf"),
