@@ -28,13 +28,27 @@ licensed under the Apache License 2.0 to remain compatible with upstream Zed.
 
 ---
 
-## Geist & Geist Mono Typefaces
+## Hurmit Nerd Font Mono Typeface
 
 Bundled in `native/crates/mergeon-ui/assets/fonts/`.
 
-- Copyright 2023–2025 Vercel, Inc. / basement.studio
+- Hermit: Copyright (c) 2013, Pablo Caro — <http://pcaro.es/>, with Reserved
+  Font Name Hermit (hence the Nerd Fonts rename to «Hurmit»)
+- Patched glyphs from the Nerd Fonts v3.5.1 archive: <https://github.com/ryanoasis/nerd-fonts/>
 - License: **SIL Open Font License 1.1 (OFL-1.1)**
-- Full license text: [`crates/mergeon-ui/assets/fonts/OFL.txt`](crates/mergeon-ui/assets/fonts/OFL.txt)
+- Full license text: [`crates/mergeon-ui/assets/fonts/LICENSE-nerd-fonts.txt`](crates/mergeon-ui/assets/fonts/LICENSE-nerd-fonts.txt)
+
+---
+
+## Source Han Sans SC Typeface (思源黑体)
+
+Bundled in `native/crates/mergeon-ui/assets/fonts/` as the CJK text fallback
+(declared in `crates/mergeon-ui/src/root.rs`).
+
+- Copyright 2014–2025 Adobe, with Reserved Font Name 'Source'. Version 2.005R:
+  <https://github.com/adobe-fonts/source-han-sans/>
+- License: **SIL Open Font License 1.1 (OFL-1.1)**
+- Full license text: [`crates/mergeon-ui/assets/fonts/LICENSE-source-han-sans.txt`](crates/mergeon-ui/assets/fonts/LICENSE-source-han-sans.txt)
 
 ---
 

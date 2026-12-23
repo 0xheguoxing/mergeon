@@ -399,7 +399,7 @@ sobre "MESSAGE" con uno o dos carriles.
 
 Con cambios sin commitear (`set_working_changes(Some(..))`) hay una fila más
 encima del primer commit: «5 uncommitted changes · 2 staged» en cursiva
-apagada (Geist no trae cursiva: se ve recta), «now», «—» y, en el grafo, un
+apagada (Hurmit Nerd Font Mono sí trae cursiva), «now», «—» y, en el grafo, un
 cuadrado hueco de borde punteado en el carril de HEAD unido a él por un tramo
 punteado. No es un commit: no se selecciona y los índices de commit
 (`painted_rows`, `row_bounds`, el ancla del scroll) no la cuentan. Lo que se

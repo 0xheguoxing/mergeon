@@ -38,7 +38,7 @@ use crate::typography::code_font;
 
 /// Cuerpo del código respecto del rem (`font-size: 0.75rem`).
 const CODE_FONT_REMS: f32 = 0.75;
-/// Señal: código en Geist Mono 12/20.
+/// Señal: código en Hurmit Nerd Font Mono 12/20.
 const CODE_LINE_HEIGHT: f32 = 20. / 12.;
 /// Radio del resaltado por palabra (`--r-1`, 2px).
 const MARK_RADIUS: Pixels = px(2.);

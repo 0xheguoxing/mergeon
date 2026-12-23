@@ -3,14 +3,15 @@
 //! `gpui_kit::open_window` monta `gpui_kit::base::Root`; este plugin se
 //! registra en [`crate::init`] y aporta dos cosas a todas las ventanas:
 //!
-//! - el texto base de la app (Señal: Geist 13px con línea de 18px), tanto
-//!   para las vistas como para diálogos, menús y toasts;
+//! - el texto base de la app (Señal: Hurmit Nerd Font Mono 13px con línea de
+//!   18px), tanto para las vistas como para diálogos, menús y toasts;
 //! - el anfitrión de toasts ([`crate::toast`]), por encima de los diálogos.
 
 use gpui_kit::base::{Root, RootPlugin};
 use gpui_kit::{
-    App, AppContext as _, Context, Div, Entity, IntoElement, ParentElement as _, Refineable as _,
-    Render, Stateful, StyleRefinement, Styled as _, Window, deferred, div, relative, rems,
+    App, AppContext as _, Context, Div, Entity, FontFallbacks, IntoElement, ParentElement as _,
+    Refineable as _, Render, Stateful, StyleRefinement, Styled as _, Window, deferred, div,
+    relative, rems,
 };
 
 use crate::dialog::DialogStack;
@@ -44,13 +45,23 @@ impl MergeonLayer {
     }
 }
 
+/// Respaldo CJK de toda la app: los glifos que Hurmit Nerd Font Mono no cubre
+/// (el chino, sobre todo) se componen con Source Han Sans SC (思源黑体),
+/// también embebida en `mergeon-ui`. El refinado del estilo base hereda a todo
+/// el árbol de cada ventana, incluidos los elementos que cambian de familia
+/// (`font_family` / `mono_font_family`), que solo sustituyen la familia y
+/// conservan la pila de respaldo.
+const CJK_FONT_FALLBACK: &str = "Source Han Sans SC";
+
 impl RootPlugin for MergeonLayer {
     fn style(&self, surface: &mut Stateful<Div>, _: &mut Window, _: &mut App) {
-        surface.style().refine(
-            &StyleRefinement::default()
-                .text_size(rems(13. / 16.))
-                .line_height(relative(18. / 13.)),
-        );
+        let mut base = StyleRefinement::default()
+            .text_size(rems(13. / 16.))
+            .line_height(relative(18. / 13.));
+        base.text.font_fallbacks = Some(FontFallbacks::from_fonts(vec![
+            CJK_FONT_FALLBACK.to_string(),
+        ]));
+        surface.style().refine(&base);
     }
 }
 

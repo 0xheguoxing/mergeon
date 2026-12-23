@@ -1174,7 +1174,7 @@ async fn restores_a_saved_scroll_position(cx: &mut TestAppContext) {
     cx.update(|cx| {
         let viewer = viewer.read(cx);
         assert!(viewer.painted_rows().contains(&1_999));
-        // Líneas de 20px (Geist Mono 12/20 de Señal).
+        // Líneas de 20px (Hurmit Nerd Font Mono 12/20 de Señal).
         assert!(viewer.scroll_position().top < 2_000. * 20.);
     });
 }

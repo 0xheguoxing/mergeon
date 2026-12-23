@@ -5,6 +5,14 @@ Los cambios notables de Mergeon se documentan en este archivo. El formato sigue
 
 ## [Sin publicar]
 
+### Corregido
+
+- **Glifos CJK sustituidos por otros hanzi en Windows (`gpui-pre-windows`, vendor):** cuando una familia de respaldo (p. ej. «Source Han Sans SC») existía a la vez en la colección embebida y en la del sistema con versiones distintas (una «思源黑体» instalada), el shaping de DirectWrite emparejaba los índices de glifo de una fuente con los contornos de otra y el chino salía con caracteres cambiados por otros (`gpui-pre-windows/MERGEON.md`). El run de glifos se empareja ahora con la cara exacta que hizo el shaping; se enlaza vendiendo `gpui-pre-windows 0.3.7` en `[patch.crates-io]`.
+
+### Cambiado
+
+- **Nueva tipografía de la app (Hurmit Nerd Font Mono + 思源黑体):** la interfaz y el código usan ahora **Hurmit Nerd Font Mono** en lugar de Geist/Geist Mono (hashes, ramas, cifras y diff incluidos; los comentarios del diff usan su cursiva), y los glifos que no cubre —el chino, sobre todo— se componen con **Source Han Sans SC (思源黑体)** mediante la pila de respaldo declarada en la raíz de cada ventana. Ambas familias van embebidas en el binario (sin depender de las fuentes del sistema) con sus licencias OFL en `mergeon-ui/assets/fonts/`. Hurmit solo trae pesos regular, negrita y ligera (más sus cursivas): los textos medium/semibold se resuelven con el peso más cercano. El generador del tema (`tools/gen-theme.py`) y las notas de terceros quedan alineados.
+
 ## [0.20.1] — 2026-12-18
 
 ### Corregido

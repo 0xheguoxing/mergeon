@@ -67,8 +67,9 @@ cualquier ventana abierta con `gpui_kit::open_window`.
 - Selección de fila «en tinta»: fondo `sel_bg`, texto `sel_fg` (metadatos
   `sel_fg_2`, ±n `sel_add`/`sel_del`) y una marca de 2px en `primary` como hijo
   absoluto a la izquierda (no un borde, para no mover el contenido).
-- Tipografía: Geist (UI) y Geist Mono (`cx.theme().mono_font_family`: hashes,
-  ramas, cifras, código), embebidas en `assets/fonts` con su licencia OFL.
+- Tipografía: Hurmit Nerd Font Mono (UI y código, `cx.theme().mono_font_family`:
+  hashes, ramas, cifras, código) con Source Han Sans SC (思源黑体) como respaldo
+  CJK declarado en `root.rs`, embebidas en `assets/fonts` con su licencia OFL.
 
 ## Catálogo
 

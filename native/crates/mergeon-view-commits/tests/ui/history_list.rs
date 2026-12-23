@@ -264,7 +264,7 @@ async fn uses_one_shared_graph_width_so_lanes_stay_aligned_across_rows(cx: &mut 
 }
 
 fn measured(text: &str) -> f64 {
-    // Ancho aproximado de Geist Mono a 11px.
+    // Ancho aproximado de Hurmit Nerd Font Mono a 11px.
     text.chars().count() as f64 * 6.6
 }
 

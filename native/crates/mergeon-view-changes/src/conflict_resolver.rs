@@ -91,7 +91,7 @@ impl WholeChoice {
 const SYNC_DELAY: Duration = Duration::from_millis(250);
 /// Líneas de contexto por encima del conflicto al saltar a él en el resultado.
 const REVEAL_CONTEXT_LINES: u32 = 4;
-/// Alto de una fila de los paneles: Geist Mono 12/20.
+/// Alto de una fila de los paneles: Hurmit Nerd Font Mono 12/20.
 const ROW_HEIGHT_REMS: f32 = 1.25;
 
 /// El estado de un archivo: su análisis, lo decidido y dónde está cada tramo

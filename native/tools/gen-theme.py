@@ -264,8 +264,8 @@ def kit_theme(mode, t):
         "is_default": True,
         "name": f"Mergeon {'Dark' if dark else 'Light'}",
         "mode": mode,
-        "font.family": "Geist",
-        "mono_font.family": "Geist Mono",
+        "font.family": "Hurmit Nerd Font Mono",
+        "mono_font.family": "Hurmit Nerd Font Mono",
         # El rem de la ventana es `font.size`: con 16 las utilidades de GPUI
         # (`h_8`, `gap_2`) miden lo mismo que las de Tailwind. El texto base de
         # 13px de Señal lo pone la raíz de mergeon-ui (`root.rs`).

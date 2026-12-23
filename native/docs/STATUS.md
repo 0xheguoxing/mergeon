@@ -29,7 +29,7 @@ cerrar cada pieza.
 
 | Pieza | Estado | Notas |
 |---|---|---|
-| `mergeon-ui` tema/fuentes/íconos | hecho | Tema «Señal» (claro y oscuro) generado con `tools/gen-theme.py`; Geist + Geist Mono embebidas; `Lucide` = catálogo completo (trazo 1,5 con terminal recto). La paridad visual con Electron de `native/e2e/` deja de cumplirse a propósito. |
+| `mergeon-ui` tema/fuentes/íconos | hecho | Tema «Señal» (claro y oscuro) generado con `tools/gen-theme.py`; Hurmit Nerd Font Mono + Source Han Sans SC (思源黑体, respaldo CJK) embebidas; `Lucide` = catálogo completo (trazo 1,5 con terminal recto). La paridad visual con Electron de `native/e2e/` deja de cumplirse a propósito. |
 | `mergeon-ui` componentes base | hecho, 58 tests | Los 18 componentes de `src/components/ui/*`; catálogo en `docs/ui-components.md`; galería `examples/gallery.rs` comparada contra la referencia Electron (`target-shots/reference-ui/`). |
 | Capturas de referencia de la app Electron | retirado (2026-11-12) | Servían para la paridad visual; se eliminaron junto con la app Electron (`reference-shots.mjs` y `reference-ui-shots.mjs` siguen en el historial de git). |
 

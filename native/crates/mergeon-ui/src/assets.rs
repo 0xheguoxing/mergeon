@@ -43,19 +43,19 @@ impl AssetSource for Assets {
     }
 }
 
-/// Geist y Geist Mono (Vercel, SIL OFL 1.1, ver `assets/fonts/OFL.txt`):
-/// instancias estáticas de los pesos que usa la UI (tema «Señal»). Geist para la
-/// interfaz; Geist Mono para hashes, ramas, cifras y código (con su cursiva para
-/// los comentarios del diff).
-const FONTS: [&[u8]; 8] = [
-    include_bytes!("../assets/fonts/Geist-Regular.ttf"),
-    include_bytes!("../assets/fonts/Geist-Medium.ttf"),
-    include_bytes!("../assets/fonts/Geist-SemiBold.ttf"),
-    include_bytes!("../assets/fonts/Geist-Bold.ttf"),
-    include_bytes!("../assets/fonts/GeistMono-Regular.ttf"),
-    include_bytes!("../assets/fonts/GeistMono-Medium.ttf"),
-    include_bytes!("../assets/fonts/GeistMono-SemiBold.ttf"),
-    include_bytes!("../assets/fonts/GeistMono-Italic.ttf"),
+/// Hurmit Nerd Font Mono (Hermit de Pablo Caro con los glifos de Nerd Fonts,
+/// SIL OFL 1.1, ver `assets/fonts/LICENSE-nerd-fonts.txt`) para toda la
+/// interfaz y el código (con su cursiva para los comentarios del diff), y
+/// Source Han Sans SC (思源黑体, Adobe, SIL OFL 1.1, ver
+/// `assets/fonts/LICENSE-source-han-sans.txt`) como respaldo CJK declarado en
+/// la raíz de cada ventana (`src/root.rs`).
+const FONTS: [&[u8]; 6] = [
+    include_bytes!("../assets/fonts/HurmitNerdFontMono-Regular.otf"),
+    include_bytes!("../assets/fonts/HurmitNerdFontMono-Bold.otf"),
+    include_bytes!("../assets/fonts/HurmitNerdFontMono-Italic.otf"),
+    include_bytes!("../assets/fonts/SourceHanSansSC-Regular.otf"),
+    include_bytes!("../assets/fonts/SourceHanSansSC-Medium.otf"),
+    include_bytes!("../assets/fonts/SourceHanSansSC-Bold.otf"),
 ];
 
 pub(crate) fn register_fonts(cx: &mut App) {
