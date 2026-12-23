@@ -88,3 +88,4 @@ strip = true
 # GPUI con un cambio propio (ver vendor/gpui-pre/MERGEON.md).
 [patch.crates-io]
 gpui-pre = { path = "vendor/gpui-pre" }
+gpui-pre-windows = { path = "vendor/gpui-pre-windows" }
